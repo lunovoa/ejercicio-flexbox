@@ -1,0 +1,56 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    height: 650px;
+    align-items: stretch;
+}
+
+img{
+    height: 100px;
+}
+
+body{
+    background-color:  rgba(162, 113, 207, 0.691);
+}
+
+.personaje{
+    background-color: rgba(122, 230, 194, 0.787);
+    margin: 15px;
+    padding: 15px;
+    width: 150px;
+}
+.shrek{
+    align-self: center;
+    order: 5;
+}
+
+.burro{
+    align-self: center;
+    order: 3;
+}
+
+.fiona{
+    align-self: flex-start;
+    align-self: stretch;
+    order: 1;
+}
+
+.gatoconbotas{
+    align-self: flex-end;
+    order: 2;
+}
+
+.pinocho{
+    align-self: flex-start;
+    order: 4;
+}
+
